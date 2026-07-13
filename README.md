@@ -3,7 +3,7 @@
 <!-- ============================================================ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Dominic%20T&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Backend%20Developer%20%C2%B7%20AI%2FML%20Engineer%20%C2%B7%20B.E.%20CS%20(AI%20Specialization)&descAlignY=62&descSize=16" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Dominic%20T&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Backend%20Developer%20%C2%B7%20AI%2FML%20Engineer%20%C2%B7%20B.E.%20CSE%20(AI%20Specialization)&descAlignY=62&descSize=16" width="100%"/>
 
 <!-- ============================================================ -->
 <!-- 2. TYPING HEADER -->
@@ -112,6 +112,13 @@ print(me.motto())
 
 ### 📊 GitHub Stats
 
+<!-- NOTE: The public github-readme-stats.vercel.app instance is shared by
+     everyone using this project and frequently hits its Vercel usage quota
+     (shows as a broken image / 402 error). If cards below stop rendering,
+     self-deploy your own free copy in ~2 minutes:
+     https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own
+     then swap "github-readme-stats.vercel.app" for your own domain below. -->
+
 <div align="center">
 
 <a href="https://github.com/DominicT05">
@@ -146,6 +153,10 @@ print(me.motto())
 <!-- ============================================================ -->
 
 ### 🏆 Trophy Wall
+
+<!-- NOTE: same shared-quota issue can hit github-profile-trophy.vercel.app.
+     Self-deploy your own free copy: https://github.com/ryo-ma/github-profile-trophy#deploy-your-own-vercel-instance
+     then swap the domain below. -->
 
 <div align="center">
 
@@ -239,7 +250,7 @@ print(me.motto())
 
 | Degree | Institution | Year | Score |
 |---|---|---|---|
-| B.E. Computer Science Engineering (AI Specialization) | Sathyabama Institute of Science & Technology, Chennai | Expected Apr 2027 | 7.7 / 10 |
+| B.E. Computer Science Engineering (AI Specialization) | Sathyabama Institute of Science & Technology, Chennai | Expected Apr 2027 | 7.8 / 10 |
 | Higher Secondary Certificate (12th Grade) | Union Christian Matric Hr. Sec. School, Chennai | Apr 2023 | 77% |
 
 </div>
