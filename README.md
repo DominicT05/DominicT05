@@ -276,7 +276,7 @@ print(me.motto())
 
 | Degree | Institution | Year | Score |
 |---|---|---|---|
-| B.E. Computer Science Engineering (AI Specialization) | Sathyabama Institute of Science & Technology, Chennai | Expected Apr 2027 | 7.7 / 10 |
+| B.E. Computer Science Engineering (AI Specialization) | Sathyabama Institute of Science & Technology, Chennai | Expected Apr 2027 | 7.8 / 10 |
 | Higher Secondary Certificate (12th Grade) | Union Christian Matric Hr. Sec. School, Chennai | Apr 2023 | 77% |
 
 </div>
