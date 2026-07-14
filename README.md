@@ -226,7 +226,7 @@ print(me.motto())
 <!-- 12. ACHIEVEMENTS -->
 <!-- ============================================================ -->
 
-### 🏅 Achievements
+### 🏅 Project Highlights
 
 <div align="center">
 
@@ -240,6 +240,32 @@ print(me.motto())
 
 </div>
 
+### 🏆 Certifications & Awards
+
+<div align="center">
+
+| | Certification / Award | Issuer |
+|---|---|---|
+| 🥇 | Best Student Award (2025) | IEI — Institution of Engineers (India) |
+| 🍃 | MongoDB Certified — for Students | MongoDB |
+| 🌐 | Modern AI | Cisco Networking Academy |
+| 🤖 | Generative AI | Microsoft |
+| 🧠 | Machine Learning | IBM |
+| 🧬 | AI for Everyone | Deep Learning (DeepLearning.AI) |
+| 🔮 | Generative AI & Agentic Architectures | Here & Now AI |
+| 🔒 | Cybersecurity Essentials | Cisco Networking Academy |
+| 💻 | Digital 101 Journey | Future Skills Prime |
+| ☁️ | Image Generation, LLMs & Captioning | Google Cloud |
+
+</div>
+
+### 🤝 Leadership & Involvement
+
+- **Secretary** — IE(I) Student Chapter, AI Division
+- **Management Team Member** — Microsoft Club
+- **Media Team** — English Literary Club
+- **Event Speaker & Coordinator** — multiple tech workshops and hackathons
+
 <!-- ============================================================ -->
 <!-- 13. EDUCATION + CURRENTLY LEARNING + FOOTER -->
 <!-- ============================================================ -->
@@ -250,7 +276,7 @@ print(me.motto())
 
 | Degree | Institution | Year | Score |
 |---|---|---|---|
-| B.E. Computer Science Engineering (AI Specialization) | Sathyabama Institute of Science & Technology, Chennai | Expected Apr 2027 | 7.8 / 10 |
+| B.E. Computer Science Engineering (AI Specialization) | Sathyabama Institute of Science & Technology, Chennai | Expected Apr 2027 | 7.7 / 10 |
 | Higher Secondary Certificate (12th Grade) | Union Christian Matric Hr. Sec. School, Chennai | Apr 2023 | 77% |
 
 </div>
