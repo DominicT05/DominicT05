@@ -219,6 +219,7 @@ print(me.motto())
 | **[HealthBridge — Outcome Oriented Treatment Planner](https://github.com/DominicT05)** | FastAPI · Multi-Agent AI · Disease Prediction · Radiology Analysis | Multi-agent healthcare AI achieving **91.3% diagnostic agreement** with clinical benchmarks and **94.7% drug-safety precision**; cut report analysis time by **~70%** across 4 specialist agent modules |
 | **[Exam Assistant Chatbot & RAG Bots](https://github.com/DominicT05)** | LangChain · RAG · OpenAI API · FastAPI · Vector DB | Indexed **500+ pages** of course material with **87% answer relevance**; cut query resolution from ~4 min to **under 15 sec**; supported **20+ concurrent users** |
 | **[Smart Industrial Safety Monitor](https://github.com/DominicT05)** | YOLOv8 · OpenCV · FastAPI · PostgreSQL | Real-time PPE / zone-breach detection pipeline with **sub-200ms** alert latency, logging structured events to PostgreSQL |
+| **[Gesture Control](https://github.com/DominicT05/Gesture-Control)** | Python · MediaPipe · OpenCV · PyAutoGUI | Real-time hand-gesture recognition system mapping webcam hand tracking to system-level mouse/keyboard automation for touchless control |
 
 </div>
 
@@ -247,6 +248,7 @@ print(me.motto())
 | | Certification / Award | Issuer |
 |---|---|---|
 | 🥇 | Best Student Award (2025) | IEI — Institution of Engineers (India) |
+| 🚀 | AWS Certified Developer - Associate | Infosys Springboard |
 | 🍃 | MongoDB Certified — for Students | MongoDB |
 | 🌐 | Modern AI | Cisco Networking Academy |
 | 🤖 | Generative AI | Microsoft |
